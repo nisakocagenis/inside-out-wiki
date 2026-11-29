@@ -74,6 +74,17 @@ body {
   .reveal { opacity: 1; translate: 0 0; transition: none; }
 }
 
+/* Bing Bong's speech bubble: visible most of the time, with short breaks */
+@keyframes bubble-peek {
+  0%, 100% { opacity: 0; transform: translateY(8px); }
+  8%, 82% { opacity: 1; transform: translateY(0); }
+  90% { opacity: 0; transform: translateY(8px); }
+}
+.bubble-peek { animation: bubble-peek 6s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) {
+  .bubble-peek { animation: none; }
+}
+
 /* ---------- Forgetting a memory for good ---------- */
 .forget-hole {
   position: absolute;

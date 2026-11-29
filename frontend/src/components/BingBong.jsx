@@ -8,14 +8,15 @@ const characterSize = () => (window.innerWidth < 640 ? 88 : 132)
 /**
  * Bing Bong wanders along the bottom of every page. Click him and the movie's
  * soundtrack opens while he dances; close the player and he walks on.
- * He can also be sent away if he is in the way.
+ * The button in the lower left corner hides him and brings him back.
  */
 export default function BingBong() {
   const [playing, setPlaying] = useState(false)
   const [hidden, setHidden] = useState(false)
   const wrapRef = useRef(null) // moves left and right
   const bodyRef = useRef(null) // hops, sways and turns
-  const { resting, goTo, setHovered } = useWanderer({ wrapRef, bodyRef, playing, hidden, size: characterSize })
+  const toggleRef = useRef(null) // the hide / bring back button he does not walk over
+  const { goTo, setHovered } = useWanderer({ wrapRef, bodyRef, keepClearRef: toggleRef, playing, hidden, size: characterSize })
 
   /** Start the music; on wide screens glide aside so the player does not cover him. */
   function startMusic() {
@@ -23,32 +24,39 @@ export default function BingBong() {
     setPlaying(true)
   }
 
-  if (hidden) {
-    return (
-      <button
-        onClick={() => setHidden(false)}
-        className="fixed bottom-3 left-3 z-40 rounded-full bg-pink-400 px-4 py-2 text-sm font-bold text-night shadow-lg"
-      >
-        {t('Bring Bing Bong back')}
-      </button>
-    )
+  function toggle() {
+    setPlaying(false) // hiding him also stops the music
+    setHidden(!hidden)
   }
+
+  const toggleButton = (
+    <button
+      ref={toggleRef}
+      onClick={toggle}
+      className="fixed bottom-3 left-3 z-40 rounded-full bg-pink-400 px-4 py-2 text-sm font-bold text-night shadow-lg transition hover:bg-pink-300"
+    >
+      {hidden ? t('Bring Bing Bong back') : t('Hide Bing Bong')}
+    </button>
+  )
+
+  if (hidden) return toggleButton
 
   return (
     <>
+      {toggleButton}
+
       <div
         ref={wrapRef}
         className="fixed bottom-1 left-0 z-40 w-[88px] will-change-transform sm:w-[132px]"
         onPointerEnter={() => setHovered(true)}
         onPointerLeave={() => setHovered(false)}
       >
-        <span
-          className={`pointer-events-none absolute -top-7 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-white px-3 py-1 text-xs font-bold text-night shadow transition-all duration-500 ${
-            resting && !playing ? 'opacity-100' : 'translate-y-2 opacity-0'
-          }`}
-        >
-          {t('Click me! 🎵')}
-        </span>
+        {/* says what a click does; it peeks out again and again, also while he walks */}
+        {!playing && (
+          <span className="bubble-peek pointer-events-none absolute -top-7 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-white px-3 py-1 text-xs font-bold text-night shadow">
+            {t('Click me for music! 🎵')}
+          </span>
+        )}
         {playing &&
           ['♪', '♫', '♪'].map((note, i) => (
             <span
@@ -73,18 +81,6 @@ export default function BingBong() {
               className="w-full drop-shadow-[0_8px_10px_rgba(0,0,0,.45)]"
             />
           </span>
-        </button>
-
-        <button
-          onClick={() => {
-            setPlaying(false)
-            setHidden(true)
-          }}
-          aria-label={t('Send Bing Bong away')}
-          title={t('Send Bing Bong away')}
-          className="absolute -right-1 top-0 h-5 w-5 rounded-full bg-black/50 text-[10px] text-white/80 hover:bg-black/80"
-        >
-          ✕
         </button>
       </div>
 
