@@ -2,6 +2,9 @@
 
 A React + Tailwind wiki about Disney/Pixar's *Inside Out* and *Inside Out 2*, in English and Turkish.
 
+**Live site:** https://inside-out-wiki.vercel.app  
+**API:** https://inside-out-wiki.onrender.com (free plan: the first request may take up to a minute)
+
 ## Data sources
 
 | Source | Used for |
