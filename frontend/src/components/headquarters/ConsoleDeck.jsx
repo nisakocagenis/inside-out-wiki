@@ -10,7 +10,7 @@ const SMALL_BUTTONS = (() => {
       }
     }
   }
-  block(100, 260, 18, 3, 17, 6, 0)
+  block(128, 260, 18, 3, 17, 6, 0) // kept clear of the left edge of the console
   block(778, 806, 14, 2, 17, 5, 1) // between the SLEEP key and the red button
   return buttons
 })()
