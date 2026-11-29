@@ -1,0 +1,268 @@
+[
+  {
+    "id": "joy",
+    "name": "Joy",
+    "movie": 1,
+    "movieTmdbId": 150540,
+    "color": "#FACC15",
+    "emoji": "😊",
+    "voicedBy": "Amy Poehler",
+    "role": "Leader of the emotions",
+    "traits": [
+      "Optimistic",
+      "Energetic",
+      "Determined"
+    ],
+    "description": "Joy is the first emotion Riley ever feels and the self-appointed leader of Headquarters. She works hard to make sure every day is a happy one, though she has to learn that other feelings matter too.",
+    "memoryColor": "golden",
+    "movies": [
+      1,
+      2
+    ],
+    "says": "Let's make it shine!",
+    "appearance": "A glowing yellow figure with short blue hair and a light green dress.",
+    "job": "Looks for the bright side of every moment and looks after Riley's happiest memories. In the first movie she learns that Riley also needs Sadness.",
+    "takesOverWhen": [
+      "Riley scores a goal",
+      "The family shares a silly tradition",
+      "A day with friends goes well"
+    ],
+    "idea": "Let's make a silly face at breakfast!"
+  },
+  {
+    "id": "sadness",
+    "name": "Sadness",
+    "movie": 1,
+    "movieTmdbId": 150540,
+    "color": "#3B82F6",
+    "emoji": "😢",
+    "voicedBy": "Phyllis Smith",
+    "role": "Keeper of empathy",
+    "traits": [
+      "Gentle",
+      "Caring",
+      "Thoughtful"
+    ],
+    "description": "Sadness touches memories and turns them blue. At first she seems like a problem, but she shows that crying and asking for help is how people reconnect with those who love them.",
+    "memoryColor": "blue",
+    "movies": [
+      1,
+      2
+    ],
+    "says": "Handle it gently...",
+    "appearance": "A small blue figure with round glasses and a big white turtleneck.",
+    "job": "Helps Riley slow down, feel a loss and ask for comfort. Her touch turns memories blue, and she shows that crying can bring people closer.",
+    "takesOverWhen": [
+      "Riley misses her old home",
+      "Something important is lost",
+      "She needs a hug and someone to listen"
+    ],
+    "idea": "Maybe we could just sit and talk about how we feel."
+  },
+  {
+    "id": "anger",
+    "name": "Anger",
+    "movie": 1,
+    "movieTmdbId": 150540,
+    "color": "#EF4444",
+    "emoji": "😡",
+    "voicedBy": "Lewis Black",
+    "role": "Guardian of fairness",
+    "traits": [
+      "Passionate",
+      "Loud",
+      "Protective"
+    ],
+    "description": "Anger cares deeply about things being fair. When something goes wrong, he blows his top, literally, with flames bursting from his head.",
+    "memoryColor": "red",
+    "movies": [
+      1,
+      2
+    ],
+    "says": "Send it already!",
+    "appearance": "A short, red, block-shaped guy in a shirt and tie whose head bursts into flames.",
+    "job": "Stands up for Riley when things are unfair. He reads the newspaper at Headquarters until something sets him off.",
+    "takesOverWhen": [
+      "Something is not fair",
+      "Plans are ruined",
+      "Someone serves broccoli on pizza"
+    ],
+    "idea": "Let's tell everyone exactly what we think. Loudly."
+  },
+  {
+    "id": "fear",
+    "name": "Fear",
+    "movie": 1,
+    "movieTmdbId": 150540,
+    "color": "#A855F7",
+    "emoji": "😨",
+    "voicedBy": "Bill Hader (Inside Out), Tony Hale (Inside Out 2)",
+    "role": "Safety officer",
+    "traits": [
+      "Cautious",
+      "Jumpy",
+      "Prepared"
+    ],
+    "description": "Fear keeps Riley safe by imagining everything that could go wrong. He is always ready with a list of dangers and a plan to avoid them.",
+    "memoryColor": "purple",
+    "movies": [
+      1,
+      2
+    ],
+    "says": "Is it safe up there?",
+    "appearance": "A tall, thin, purple figure with a single curly hair and a checked sweater vest.",
+    "job": "Scans for danger and prepares Riley for anything that could go wrong, often with a long list.",
+    "takesOverWhen": [
+      "It is the first day at a new school",
+      "A dark basement is waiting",
+      "A risk has not been thought through"
+    ],
+    "idea": "Let's make a list of every possible danger first."
+  },
+  {
+    "id": "disgust",
+    "name": "Disgust",
+    "movie": 1,
+    "movieTmdbId": 150540,
+    "color": "#84CC16",
+    "emoji": "🤢",
+    "voicedBy": "Mindy Kaling (Inside Out), Liza Lapira (Inside Out 2)",
+    "role": "Social and style expert",
+    "traits": [
+      "Sassy",
+      "Picky",
+      "Stylish"
+    ],
+    "description": "Disgust protects Riley from being poisoned, physically and socially. She has strong opinions about broccoli, fashion and anything that is not cool.",
+    "memoryColor": "green",
+    "movies": [
+      1,
+      2
+    ],
+    "says": "Hope it looks good.",
+    "appearance": "A green figure with long lashes, a green dress and a pink scarf.",
+    "job": "Keeps Riley from being poisoned, both by strange food and by social disasters. She always has an opinion.",
+    "takesOverWhen": [
+      "Broccoli appears on the plate",
+      "Something is totally uncool",
+      "An outfit needs judging"
+    ],
+    "idea": "Let's pick an outfit nobody else can copy."
+  },
+  {
+    "id": "anxiety",
+    "name": "Anxiety",
+    "movie": 2,
+    "movieTmdbId": 1022789,
+    "color": "#F97316",
+    "emoji": "😰",
+    "voicedBy": "Maya Hawke",
+    "role": "Planner of the future",
+    "traits": [
+      "Energetic",
+      "Overthinking",
+      "Driven"
+    ],
+    "description": "Anxiety arrives when Riley becomes a teenager. She is always planning for the future and worrying about worst-case scenarios, believing she is helping Riley succeed.",
+    "memoryColor": "orange",
+    "movies": [
+      2
+    ],
+    "says": "Double-check everything!",
+    "appearance": "A wiry orange figure with wild feathery hair, huge eyes and a wide grin.",
+    "job": "Plans for every possible future. In the second movie she takes over the controls to help Riley fit in, and has to learn that she cannot control everything.",
+    "takesOverWhen": [
+      "A big tryout is coming",
+      "Riley worries about making new friends",
+      "There are too many what-ifs"
+    ],
+    "idea": "Let's plan for tomorrow, and next week, and the next five years!"
+  },
+  {
+    "id": "envy",
+    "name": "Envy",
+    "movie": 2,
+    "movieTmdbId": 1022789,
+    "color": "#2DD4BF",
+    "emoji": "🥺",
+    "voicedBy": "Ayo Edebiri",
+    "role": "Dreamer of what others have",
+    "traits": [
+      "Tiny",
+      "Wide-eyed",
+      "Wishful"
+    ],
+    "description": "Envy is a very small emotion with very big eyes. She notices everything other people have and wishes Riley could have it too.",
+    "memoryColor": "teal",
+    "movies": [
+      2
+    ],
+    "says": "I want that island!",
+    "appearance": "A tiny teal figure with enormous sparkling eyes.",
+    "job": "Notices what other people have and pushes Riley to want it too, whether it is a skill, a style or a place in the team.",
+    "takesOverWhen": [
+      "An older player looks very cool",
+      "Someone has something new",
+      "Riley compares herself with others"
+    ],
+    "idea": "Let's dye a streak in our hair, like the older girls."
+  },
+  {
+    "id": "ennui",
+    "name": "Ennui",
+    "movie": 2,
+    "movieTmdbId": 1022789,
+    "color": "#6366F1",
+    "emoji": "😑",
+    "voicedBy": "Adèle Exarchopoulos",
+    "role": "Master of boredom",
+    "traits": [
+      "Bored",
+      "Dramatic",
+      "Unbothered"
+    ],
+    "description": "Ennui is the French word for boredom, and she controls Headquarters from a couch with her phone. Nothing is ever quite interesting enough.",
+    "memoryColor": "indigo",
+    "movies": [
+      2
+    ],
+    "says": "Sure. Whatever.",
+    "appearance": "A long, indigo figure who droops over the couch with a phone in hand.",
+    "job": "Brings the teenage boredom and sarcasm. She can run the console from her phone without getting up.",
+    "takesOverWhen": [
+      "Something is far too childish",
+      "Riley wants to seem unimpressed",
+      "Nothing feels interesting"
+    ],
+    "idea": "Let's do nothing. Very slowly."
+  },
+  {
+    "id": "embarrassment",
+    "name": "Embarrassment",
+    "movie": 2,
+    "movieTmdbId": 1022789,
+    "color": "#EC4899",
+    "emoji": "😳",
+    "voicedBy": "Paul Walter Hauser",
+    "role": "Shy giant",
+    "traits": [
+      "Shy",
+      "Big-hearted",
+      "Hoodie-wearing"
+    ],
+    "description": "Embarrassment is the biggest emotion in Headquarters, but he tries to hide inside his hoodie. He wants to disappear whenever Riley feels awkward.",
+    "memoryColor": "pink",
+    "movies": [
+      2
+    ],
+    "says": "Nobody look, okay?",
+    "appearance": "A huge pink figure in a grey hoodie who pulls the strings tight to hide.",
+    "job": "Makes Riley want to disappear when she feels awkward. Under the hoodie he has a kind heart and quietly helps Sadness.",
+    "takesOverWhen": [
+      "Riley says something awkward",
+      "Everyone is looking at her",
+      "Parents act silly in public"
+    ],
+    "idea": "Let's hide in our hoodie until it blows over."
+  }
+]

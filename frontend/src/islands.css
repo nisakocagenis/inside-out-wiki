@@ -1,0 +1,143 @@
+/* ---------- Islands of personality ----------
+   Parts of an island only move while it is selected (inside .island-alive),
+   the way an island lights up in the film when Riley uses it. */
+
+/* arriving in the middle window, and the name sign lighting up */
+@keyframes isl-arrive {
+  0% { transform: scale(0.45); }
+  70% { transform: scale(1.08); }
+  100% { transform: scale(1); }
+}
+@keyframes isl-sign {
+  0% { opacity: 0; transform: translateY(-14px); }
+  40% { opacity: 1; }
+  55% { opacity: .35; }
+  100% { opacity: 1; transform: translateY(0); }
+}
+.isl-arrive { animation: isl-arrive 0.7s ease-out; transform-box: fill-box; transform-origin: center; }
+.isl-sign { animation: isl-sign 0.6s ease-out both; }
+
+@keyframes isl-glow {
+  0%, 100% { transform: scale(0.92); opacity: .75; }
+  50% { transform: scale(1.12); opacity: 1; }
+}
+@keyframes isl-spark {
+  0% { transform: translateY(0); opacity: 0; }
+  25% { opacity: 1; }
+  100% { transform: translateY(-70px); opacity: 0; }
+}
+@keyframes isl-hop {
+  0%, 60%, 100% { transform: translateY(0); }
+  30% { transform: translateY(-9px); }
+}
+@keyframes isl-sway {
+  0%, 100% { transform: rotate(-7deg); }
+  50% { transform: rotate(7deg); }
+}
+@keyframes isl-wobble {
+  0%, 100% { transform: rotate(-11deg) translateY(0); }
+  25% { transform: rotate(0deg) translateY(-8px); }
+  50% { transform: rotate(11deg) translateY(0); }
+  75% { transform: rotate(0deg) translateY(-8px); }
+}
+@keyframes isl-beat {
+  0%, 40%, 100% { transform: scale(1); }
+  20% { transform: scale(1.45); }
+}
+@keyframes isl-smoke {
+  0% { transform: translate(0, 8px) scale(0.6); opacity: 0; }
+  30% { opacity: 1; }
+  100% { transform: translate(10px, -26px) scale(1.5); opacity: 0; }
+}
+@keyframes isl-stick-a {
+  0%, 100% { transform: rotate(0deg); }
+  45% { transform: rotate(22deg); }
+  60% { transform: rotate(-8deg); }
+}
+@keyframes isl-stick-b {
+  0%, 100% { transform: rotate(0deg); }
+  45% { transform: rotate(-22deg); }
+  60% { transform: rotate(8deg); }
+}
+/* the puck is shot into the goal and comes back */
+@keyframes isl-puck {
+  0%, 15% { transform: translate(0, 0); }
+  45%, 65% { transform: translate(-40px, -14px); }
+  100% { transform: translate(0, 0); }
+}
+@keyframes isl-flag {
+  0%, 100% { transform: scaleX(1) skewY(0deg); }
+  50% { transform: scaleX(0.75) skewY(8deg); }
+}
+/* flipping horizontally looks like a carousel turning */
+@keyframes isl-carousel {
+  0%, 100% { transform: scaleX(1); }
+  50% { transform: scaleX(-1); }
+}
+@keyframes isl-tilt {
+  0%, 100% { transform: rotate(-16deg); }
+  50% { transform: rotate(16deg); }
+}
+@keyframes isl-gavel {
+  0%, 100% { transform: rotate(-35deg); }
+  45% { transform: rotate(22deg); }
+  55% { transform: rotate(12deg); }
+}
+@keyframes isl-sweep {
+  0%, 100% { transform: rotate(-20deg); }
+  50% { transform: rotate(20deg); }
+}
+@keyframes isl-thump {
+  0%, 100% { transform: scale(1); }
+  15% { transform: scale(1.14); }
+  30% { transform: scale(1); }
+}
+@keyframes isl-star {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+@keyframes isl-bat {
+  0%, 100% { transform: translate(0, 0) scaleY(1); }
+  20% { transform: translate(16px, -10px) scaleY(0.5); }
+  40% { transform: translate(30px, 2px) scaleY(1); }
+  60% { transform: translate(6px, 14px) scaleY(0.5); }
+  80% { transform: translate(-18px, 2px) scaleY(1); }
+}
+
+.island-alive .isl-glow { animation: isl-glow 2.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+.island-alive .isl-spark { animation: isl-spark 2.8s ease-out infinite both; }
+.island-alive .isl-hop { animation: isl-hop 1.1s ease-in-out infinite; }
+.island-alive .isl-sway { animation: isl-sway 2.2s ease-in-out infinite; transform-box: fill-box; transform-origin: 50% 100%; }
+.island-alive .isl-balloon { animation: isl-sway 1.8s ease-in-out infinite; transform-box: fill-box; transform-origin: 50% 100%; }
+.island-alive .isl-wobble { animation: isl-wobble 1.6s ease-in-out infinite; transform-box: fill-box; transform-origin: 50% 100%; }
+.island-alive .isl-beat { animation: isl-beat 1.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+.island-alive .isl-smoke { animation: isl-smoke 2.6s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+.island-alive .isl-stick-a { animation: isl-stick-a 1.6s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+.island-alive .isl-stick-b { animation: isl-stick-b 1.6s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+.island-alive .isl-puck { animation: isl-puck 1.6s ease-in-out infinite; }
+.island-alive .isl-flag { animation: isl-flag 0.9s ease-in-out infinite; transform-box: fill-box; transform-origin: 0 50%; }
+.island-alive .isl-light { animation-duration: 0.8s; }
+.island-alive .isl-carousel { animation: isl-carousel 1.8s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+.island-alive .isl-tilt { animation: isl-tilt 2.4s ease-in-out infinite; transform-box: fill-box; transform-origin: 50% 37%; }
+.island-alive .isl-gavel { animation: isl-gavel 1.4s ease-in infinite; transform-box: fill-box; transform-origin: 0 50%; }
+.island-alive .isl-sweep { animation: isl-sweep 1.8s ease-in-out infinite; transform-box: fill-box; transform-origin: 50% 0; }
+.island-alive .isl-thump { animation: isl-thump 0.9s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+.island-alive .isl-star { animation: isl-star 4s linear infinite; transform-box: fill-box; transform-origin: center; }
+.island-alive .isl-bat { animation: isl-bat 3.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+
+/* flashing lights of the puberty alarm */
+@keyframes hq-alarm {
+  0%, 100% { opacity: 0; }
+  50% { opacity: .45; }
+}
+.hq-alarm { animation: hq-alarm 0.7s ease-in-out infinite; }
+
+/* the sparks are invisible when they are not animating */
+.isl-spark { opacity: 0; }
+
+@media (prefers-reduced-motion: reduce) {
+  .isl-arrive, .isl-sign, .island-alive * {
+    animation: none !important;
+  }
+  .hq-alarm { animation: none; opacity: .3; }
+}

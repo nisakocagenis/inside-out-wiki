@@ -1,0 +1,213 @@
+@import "tailwindcss";
+
+/* Theme tokens: night-sky "Headquarters" palette */
+@theme {
+  --color-night: #120a2e;
+  --color-night-2: #1d1250;
+  --color-panel: #261a63;
+  --font-display: "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #1b1040; /* the room picture is drawn by <RoomBackground /> */
+  color: #f4f1ff;
+  font-family: var(--font-display);
+}
+
+/* ---------- Emotion sliders ----------
+   Browsers pick a light or dark track depending on the accent color, so the
+   track is drawn here: always white, filled with the emotion's color. */
+.emotion-slider {
+  appearance: none;
+  height: 18px;
+  background: transparent;
+  cursor: pointer;
+}
+.emotion-slider::-webkit-slider-runnable-track {
+  height: 8px;
+  border-radius: 999px;
+  background: linear-gradient(to right, var(--slider-color) var(--slider-value), #fff var(--slider-value));
+}
+.emotion-slider::-webkit-slider-thumb {
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  margin-top: -5px; /* centers the thumb on the 8px track */
+  border: 3px solid #fff;
+  border-radius: 50%;
+  background: var(--slider-color);
+  box-shadow: 0 1px 5px rgb(0 0 0 / 0.5);
+}
+.emotion-slider::-moz-range-track {
+  height: 8px;
+  border-radius: 999px;
+  background: #fff;
+}
+.emotion-slider::-moz-range-progress {
+  height: 8px;
+  border-radius: 999px;
+  background: var(--slider-color);
+}
+.emotion-slider::-moz-range-thumb {
+  width: 12px;
+  height: 12px;
+  border: 3px solid #fff;
+  border-radius: 50%;
+  background: var(--slider-color);
+  box-shadow: 0 1px 5px rgb(0 0 0 / 0.5);
+}
+
+/* a memory that has faded loses all of its colors */
+.memory-faded { filter: grayscale(1) brightness(0.75); }
+
+/* ---------- Forgetting a memory for good ---------- */
+.forget-hole {
+  position: absolute;
+  left: 50%;
+  bottom: 8vh;
+  width: min(420px, 90vw);
+  height: 110px;
+  translate: -50% 50%;
+  border-radius: 50%;
+  background: radial-gradient(ellipse, #000 45%, #2e2647 68%, transparent 72%);
+  box-shadow: 0 0 60px 8px rgb(109 91 208 / 0.45);
+  animation: forget-hole 1.2s ease-in-out infinite;
+}
+.forget-orb {
+  position: absolute;
+  left: calc(50% - 48px);
+  top: 28vh;
+  animation: forget-fall 2.4s cubic-bezier(.5, 0, .8, .6) both;
+}
+.forget-dust {
+  position: absolute;
+  left: 50%;
+  bottom: 8vh;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #cbd5e1;
+  opacity: 0;
+  animation: forget-dust 1.3s ease-out both;
+}
+@keyframes forget-hole {
+  0%, 100% { scale: 1; }
+  50% { scale: 1.08; }
+}
+/* hang for a moment, then spiral down into the hole */
+@keyframes forget-fall {
+  0% { transform: translate(var(--x), 0) rotate(0deg) scale(1); opacity: 1; }
+  25% { transform: translate(var(--x), -26px) rotate(-20deg) scale(1.08); opacity: 1; }
+  100% { transform: translate(0, calc(64vh - 48px)) rotate(720deg) scale(0.05); opacity: 0; }
+}
+@keyframes forget-dust {
+  0% { transform: translate(0, 0) scale(1); opacity: 0.9; }
+  100% { transform: translate(var(--dx), var(--dy)) scale(0.2); opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .forget-hole, .forget-dust { animation: none; }
+  .forget-orb { animation-duration: 0.01s; }
+}
+
+/* ---------- Memory orb animations ---------- */
+@keyframes orb-pop {
+  0% { transform: scale(0); opacity: 0; }
+  60% { transform: scale(1.15); opacity: 1; }
+  100% { transform: scale(1); opacity: 1; }
+}
+@keyframes orb-glow {
+  0%, 100% { filter: drop-shadow(0 0 14px var(--glow)); }
+  50% { filter: drop-shadow(0 0 38px var(--glow)); }
+}
+@keyframes orb-float {
+  0%, 100% { translate: 0 0; }
+  50% { translate: 0 -8px; }
+}
+@keyframes sparkle {
+  0% { transform: translate(0, 0) scale(1); opacity: 1; }
+  100% { transform: translate(var(--dx), var(--dy)) scale(0); opacity: 0; }
+}
+@keyframes squash {
+  0% { transform: scale(1, 1); }
+  25% { transform: scale(1.2, 0.78); }
+  55% { transform: scale(0.94, 1.08); }
+  100% { transform: scale(1, 1); }
+}
+@keyframes ring {
+  0% { transform: scale(0.7); opacity: 0.9; }
+  100% { transform: scale(1.9); opacity: 0; }
+}
+@keyframes tube-flow {
+  from { background-position: 0 0; }
+  to { background-position: 0 -36px; }
+}
+@keyframes island-bob {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-7px); }
+}
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-7px); }
+  40% { transform: translateX(6px); }
+  60% { transform: translateX(-4px); }
+  80% { transform: translateX(3px); }
+}
+@keyframes room-twinkle {
+  0%, 100% { opacity: 1; }
+  50% { opacity: .45; }
+}
+@keyframes ripple {
+  from { transform: scale(0.25); opacity: 0.9; }
+  to { transform: scale(1.8); opacity: 0; }
+}
+@keyframes char-rise {
+  from { transform: translateY(70px) scale(0.7); opacity: 0; }
+  to { transform: translateY(0) scale(1); opacity: 1; }
+}
+@keyframes note {
+  from { transform: translateY(0); opacity: 1; }
+  to { transform: translateY(-70px); opacity: 0; }
+}
+@keyframes bin-bump {
+  0% { transform: scale(1); }
+  40% { transform: scale(1.12); }
+  100% { transform: scale(1); }
+}
+
+@keyframes orb-swirl {
+  to { transform: rotate(360deg); }
+}
+
+.animate-orb-swirl { animation: orb-swirl 14s linear infinite; }
+.animate-orb-pop { animation: orb-pop 0.7s ease-out both; }
+.animate-orb-glow { animation: orb-glow 2s ease-in-out infinite; }
+.animate-orb-float { animation: orb-float 3s ease-in-out infinite; }
+.animate-squash { animation: squash 0.35s ease-out; }
+.animate-ring { animation: ring 0.9s ease-out forwards; }
+.animate-tube-flow { animation: tube-flow 0.4s linear infinite; }
+.island-bob { animation: island-bob 4s ease-in-out infinite; }
+.animate-fade-in { animation: fade-in 0.5s ease both; }
+.animate-shake { animation: shake 0.5s ease; }
+.room-twinkle { animation: room-twinkle 3.5s ease-in-out infinite; }
+.ripple { animation: ripple 1.2s ease-out both; transform-box: fill-box; transform-origin: center; }
+.char-rise { animation: char-rise 0.5s cubic-bezier(.2,1.4,.4,1) both; transform-box: fill-box; transform-origin: 50% 100%; }
+.animate-note { animation: note 1.6s ease-out infinite; }
+.animate-bin-bump { animation: bin-bump 0.5s ease-out; }
+.sparkle { animation: sparkle 0.9s ease-out forwards; }
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-note, .ripple, .char-rise, .room-twinkle, .island-bob, .animate-fade-in, .animate-shake, .animate-squash, .animate-ring, .animate-tube-flow, .animate-orb-swirl, .animate-orb-pop, .animate-orb-glow, .animate-orb-float, .animate-bin-bump, .sparkle {
+    animation: none;
+  }
+}

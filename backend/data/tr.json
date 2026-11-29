@@ -1,0 +1,319 @@
+{
+  "emotions": {
+    "joy": {
+      "name": "Neşe",
+      "role": "Duyguların lideri",
+      "traits": [
+        "İyimser",
+        "Enerjik",
+        "Kararlı"
+      ],
+      "description": "Neşe, Riley’nin hissettiği ilk duygu ve Merkez’in kendi kendini atamış lideridir. Her günün mutlu geçmesi için çok çalışır; ama diğer duyguların da önemli olduğunu öğrenmesi gerekir.",
+      "says": "Hadi parlatalım!",
+      "appearance": "Kısa mavi saçlı, açık yeşil elbiseli, ışıl ışıl sarı bir figür.",
+      "job": "Her anın iyi tarafını arar ve Riley’nin mutlu anılarına göz kulak olur. İlk filmde Riley’nin Üzüntü’ye de ihtiyacı olduğunu öğrenir.",
+      "takesOverWhen": [
+        "Riley gol attığında",
+        "Ailece komik bir gelenek yaşandığında",
+        "Arkadaşlarla gün güzel geçtiğinde"
+      ],
+      "idea": "Kahvaltıda komik bir surat yapalım!",
+      "memoryColor": "altın"
+    },
+    "sadness": {
+      "name": "Üzüntü",
+      "role": "Empatinin koruyucusu",
+      "traits": [
+        "Nazik",
+        "Şefkatli",
+        "Düşünceli"
+      ],
+      "description": "Üzüntü dokunduğu anıları maviye boyar. Başta bir sorun gibi görünür; ama ağlamanın ve yardım istemenin insanları sevdiklerine yeniden bağladığını gösterir.",
+      "says": "Nazikçe tut...",
+      "appearance": "Yuvarlak gözlüklü, büyük beyaz balıkçı yaka kazaklı küçük mavi bir figür.",
+      "job": "Riley’nin yavaşlamasına, kaybını hissetmesine ve teselli istemesine yardım eder. Dokunuşu anıları maviye çevirir ve ağlamanın insanları yakınlaştırabileceğini gösterir.",
+      "takesOverWhen": [
+        "Riley eski evini özlediğinde",
+        "Önemli bir şey kaybedildiğinde",
+        "Bir sarılmaya ve dinleyen birine ihtiyaç duyduğunda"
+      ],
+      "idea": "Belki oturup nasıl hissettiğimizi konuşabiliriz.",
+      "memoryColor": "mavi"
+    },
+    "anger": {
+      "name": "Öfke",
+      "role": "Adaletin bekçisi",
+      "traits": [
+        "Tutkulu",
+        "Gürültücü",
+        "Koruyucu"
+      ],
+      "description": "Öfke her şeyin adil olmasını çok önemser. Bir şeyler ters gittiğinde tepesi atar, hem de gerçekten: kafasından alevler fışkırır.",
+      "says": "Yolla gitsin artık!",
+      "appearance": "Gömlekli ve kravatlı, kısa, kırmızı, küp gibi biri; kafası alev alır.",
+      "job": "Haksızlık olduğunda Riley’nin hakkını savunur. Bir şey onu kızdırana kadar Merkez’de gazetesini okur.",
+      "takesOverWhen": [
+        "Bir şey adil olmadığında",
+        "Planlar bozulduğunda",
+        "Pizzaya brokoli konduğunda"
+      ],
+      "idea": "Herkese ne düşündüğümüzü aynen söyleyelim. Bağırarak.",
+      "memoryColor": "kırmızı"
+    },
+    "fear": {
+      "name": "Korku",
+      "role": "Güvenlik sorumlusu",
+      "traits": [
+        "Temkinli",
+        "Ürkek",
+        "Hazırlıklı"
+      ],
+      "description": "Korku, ters gidebilecek her şeyi hayal ederek Riley’yi güvende tutar. Elinde her zaman bir tehlike listesi ve onlardan kaçma planı vardır.",
+      "says": "Orası güvenli mi?",
+      "appearance": "Tek bir kıvırcık saç teli olan, kareli süveter yelekli, uzun ince mor bir figür.",
+      "job": "Tehlikeleri tarar ve Riley’yi ters gidebilecek her şeye hazırlar; çoğu zaman uzun bir listeyle.",
+      "takesOverWhen": [
+        "Yeni okulda ilk gün olduğunda",
+        "Karanlık bir bodrum beklediğinde",
+        "Bir risk iyice düşünülmediğinde"
+      ],
+      "idea": "Önce bütün olası tehlikelerin listesini yapalım.",
+      "memoryColor": "mor"
+    },
+    "disgust": {
+      "name": "Tiksinti",
+      "role": "Sosyal hayat ve tarz uzmanı",
+      "traits": [
+        "İğneleyici",
+        "Seçici",
+        "Şık"
+      ],
+      "description": "Tiksinti, Riley’yi hem gerçekten hem de sosyal olarak zehirlenmekten korur. Brokoli, moda ve havalı olmayan her şey hakkında keskin fikirleri vardır.",
+      "says": "Umarım güzel görünür.",
+      "appearance": "Uzun kirpikli, yeşil elbiseli ve pembe fularlı yeşil bir figür.",
+      "job": "Riley’yi garip yemeklerden de sosyal felaketlerden de korur. Her konuda bir fikri vardır.",
+      "takesOverWhen": [
+        "Tabakta brokoli belirdiğinde",
+        "Bir şey hiç havalı olmadığında",
+        "Bir kıyafet yorum beklediğinde"
+      ],
+      "idea": "Kimsenin taklit edemeyeceği bir kombin seçelim.",
+      "memoryColor": "yeşil"
+    },
+    "anxiety": {
+      "name": "Kaygı",
+      "role": "Geleceğin planlayıcısı",
+      "traits": [
+        "Enerjik",
+        "Fazla düşünen",
+        "Hırslı"
+      ],
+      "description": "Kaygı, Riley ergenliğe adım attığında gelir. Sürekli geleceği planlar ve en kötü senaryoları düşünür; böylece Riley’nin başarılı olmasına yardım ettiğine inanır.",
+      "says": "Her şeyi iki kez kontrol et!",
+      "appearance": "Dağınık tüy gibi saçlı, kocaman gözlü, geniş gülümsemeli, ince turuncu bir figür.",
+      "job": "Olası her geleceği planlar. İkinci filmde Riley uyum sağlasın diye kontrolü ele alır ve her şeyi yönetemeyeceğini öğrenmesi gerekir.",
+      "takesOverWhen": [
+        "Büyük bir seçme yaklaştığında",
+        "Riley yeni arkadaş edinemeyeceğinden endişelendiğinde",
+        "Çok fazla “ya olursa” biriktiğinde"
+      ],
+      "idea": "Yarını, gelecek haftayı ve önümüzdeki beş yılı planlayalım!",
+      "memoryColor": "turuncu"
+    },
+    "envy": {
+      "name": "Gıpta",
+      "role": "Başkalarında olanın hayalcisi",
+      "traits": [
+        "Minicik",
+        "Kocaman gözlü",
+        "İstekli"
+      ],
+      "description": "Gıpta, kocaman gözleri olan çok küçük bir duygudur. Başkalarının sahip olduğu her şeyi fark eder ve Riley’nin de sahip olmasını ister.",
+      "says": "O adayı istiyorum!",
+      "appearance": "Kocaman parlak gözlü, minicik turkuaz bir figür.",
+      "job": "Başkalarında olanı fark eder ve Riley’yi de onu istemeye iter: bir yetenek, bir tarz ya da takımda bir yer.",
+      "takesOverWhen": [
+        "Daha büyük bir oyuncu çok havalı göründüğünde",
+        "Birinin yeni bir şeyi olduğunda",
+        "Riley kendini başkalarıyla kıyasladığında"
+      ],
+      "idea": "Büyük kızlar gibi saçımıza bir tutam boya atalım.",
+      "memoryColor": "turkuaz"
+    },
+    "ennui": {
+      "name": "Bıkkınlık",
+      "role": "Can sıkıntısının ustası",
+      "traits": [
+        "Sıkılmış",
+        "Dramatik",
+        "Umursamaz"
+      ],
+      "description": "Bıkkınlık (Fransızcasıyla Ennui) Merkez’i elinde telefonuyla bir kanepeden yönetir. Hiçbir şey yeterince ilginç değildir.",
+      "says": "Tabii. Neyse.",
+      "appearance": "Elinde telefonla kanepeye serilen uzun, çivit mavisi bir figür.",
+      "job": "Ergenlik sıkıntısını ve alaycılığını getirir. Konsolu yerinden kalkmadan telefonundan yönetebilir.",
+      "takesOverWhen": [
+        "Bir şey fazla çocukça olduğunda",
+        "Riley etkilenmemiş görünmek istediğinde",
+        "Hiçbir şey ilginç gelmediğinde"
+      ],
+      "idea": "Hiçbir şey yapmayalım. Çok yavaşça.",
+      "memoryColor": "çivit mavisi"
+    },
+    "embarrassment": {
+      "name": "Utanç",
+      "role": "Utangaç dev",
+      "traits": [
+        "Utangaç",
+        "Koca yürekli",
+        "Kapüşonlu"
+      ],
+      "description": "Utanç Merkez’deki en iri duygudur ama kapüşonunun içine saklanmaya çalışır. Riley ne zaman mahcup olsa yok olmak ister.",
+      "says": "Kimse bakmasın, olur mu?",
+      "appearance": "Saklanmak için kapüşonunun iplerini sıkan, gri sweatshirt’lü kocaman pembe bir figür.",
+      "job": "Riley mahcup olduğunda ona yok olma isteği verir. Kapüşonun altında iyi bir kalbi vardır ve sessizce Üzüntü’ye yardım eder.",
+      "takesOverWhen": [
+        "Riley garip bir şey söylediğinde",
+        "Herkes ona baktığında",
+        "Anne babası herkesin içinde şaklabanlık yaptığında"
+      ],
+      "idea": "Ortalık yatışana kadar kapüşona saklanalım.",
+      "memoryColor": "pembe"
+    }
+  },
+  "places": {
+    "family-island": {
+      "name": "Aile Adası",
+      "type": "Kişilik Adası",
+      "description": "Riley’nin anne babasına sevgisi ve ailenin komik gelenekleri üzerine kuruludur. İlk filmde kişiliğinin en büyük adasıdır; devam filminde Riley büyüdükçe en küçüğüne dönüşür."
+    },
+    "goofball-island": {
+      "name": "Şapşallık Adası",
+      "type": "Kişilik Adası",
+      "description": "Oyuncaklarla, şaklabanlıklarla ve kocaman bir palyaço yüzüyle dolu bir ada. Gücünü Riley’nin en şapşal olduğu anlardan alır."
+    },
+    "hockey-island": {
+      "name": "Hokey Adası",
+      "type": "Kişilik Adası",
+      "description": "Hokey malzemeleriyle süslüdür ve adaların ortasında durur. Riley’nin bu oyuna olan sevgisinden büyür."
+    },
+    "friendship-island": {
+      "name": "Arkadaşlık Adası",
+      "type": "Kişilik Adası",
+      "description": "Riley’nin arkadaşlarıyla bağından oluşan, sahnesi ve ışık dizileriyle lunapark gibi bir ada. Onlardan uzak hissettiğinde çöker."
+    },
+    "honesty-island": {
+      "name": "Dürüstlük Adası",
+      "type": "Kişilik Adası",
+      "description": "Terazi ve tokmaklarla dolu, tepesinde bir adliye binası olan ada. Riley’nin doğruyu söylediği zamanlardan doğar."
+    },
+    "boy-band-island": {
+      "name": "Erkek Müzik Grubu Adası",
+      "type": "Kişilik Adası",
+      "description": "İlk filmin sonunda beliren, Riley’nin bir erkek müzik grubuna hayranlığıyla kurulan ışıltılı bir sahne adası. Devam filminde grup dağılmıştır."
+    },
+    "tragic-vampire-romance-island": {
+      "name": "Trajik Vampir Aşkı Adası",
+      "type": "Kişilik Adası",
+      "description": "Riley büyürken ilk filmin sonunda ortaya çıkan, ürpertici bir şatosu olan kasvetli ada. Devam filminde artık yoktur."
+    },
+    "headquarters": {
+      "name": "Merkez",
+      "type": "Kontrol odası",
+      "description": "Riley’nin zihninin kontrol odası. Duygular konsolun başında durur, Riley’nin hayatını onun gözünden izler ve tepki vermesi için düğmelere basar. Temel anılar burada özel bir yuvada saklanır."
+    },
+    "long-term-memory": {
+      "name": "Uzun Süreli Hafıza",
+      "type": "Depo",
+      "description": "Kilometrelerce uzanan dev bir raf labirenti. Anı küreleri her gece saklanmak üzere tüple buraya gönderilir."
+    },
+    "imagination-land": {
+      "name": "Hayal Diyarı",
+      "type": "Diyar",
+      "description": "Riley’nin hayal gücünün özgürce koştuğu yer: bulut kasabası, Bulut Diyarı ve patates kızartması ormanı."
+    },
+    "memory-dump": {
+      "name": "Anı Çöplüğü",
+      "type": "Karanlık çukur",
+      "description": "Solan anıların unutulmaya gittiği derin bir çukur. İşçiler gri küreleri süpürüp sonsuza dek aşağı atar."
+    },
+    "abstract-thought": {
+      "name": "Soyut Düşünce",
+      "type": "Tuhaf bölge",
+      "description": "Karakterlerin şekillere dönüştüğü bir oda: önce üç boyuttan iki boyuta, sonra basit çizgilere, en sonunda saf fikirlere."
+    },
+    "sense-of-self": {
+      "name": "Benlik Duygusu",
+      "type": "Zihnin özü",
+      "description": "Riley’nin zihnindeki parlayan, ağaca benzer bir yapı. Sahip olduğu her inanç, kim olduğunun bir parçasına dönüşen parlak bir ipliktir."
+    },
+    "belief-system": {
+      "name": "İnanç Sistemi",
+      "type": "Bahçe",
+      "description": "Her biri Riley’nin kendisi hakkındaki bir inancı olan parlayan ipliklerden bir koru. Riley kendini iyi hissettikçe Neşe buraya yenisini eker."
+    },
+    "back-of-the-mind": {
+      "name": "Zihnin Arka Tarafı",
+      "type": "Depo",
+      "description": "Sürgün edilen duygu ve düşüncelerin itildiği yer. Kaygı kontrolü ele alınca Neşe ve eski duygular buraya düşer."
+    }
+  },
+  "scenes": {
+    "hockey": {
+      "name": "Hokey maçı",
+      "thoughts": {
+        "joy": "Kale bomboş! Gelmiş geçmiş en iyi şut olacak!",
+        "sadness": "Ya bu birlikte son maçımızsa...",
+        "anger": "O kaleci bizi durdurabileceğini mi sanıyor? SERT vur!",
+        "fear": "Buz kaygan. Ve o disk çok hızlı!",
+        "disgust": "Iyy. Başkasının terli kask kokusu.",
+        "anxiety": "Ya kaçırırsak, koç görürse ve takıma hiç giremezsek?",
+        "envy": "Onun sopası bizimkinden çok daha havalı.",
+        "ennui": "Off. Yine paten.",
+        "embarrassment": "Herkes bakıyor. Lütfen düşme."
+      }
+    },
+    "dinner": {
+      "name": "Akşam yemeği",
+      "thoughts": {
+        "joy": "Annemle babam burada. Onlara komik bir şey anlat!",
+        "sadness": "Artık evimizin tadını vermiyor.",
+        "anger": "Bunu yemeden tatlı yok mu? İnanılmaz!",
+        "fear": "Günümüzü soracaklar. Ne diyeceğiz?!",
+        "disgust": "Brokoli. Tabakta. Asla olmaz.",
+        "anxiety": "Sessizler. Üzgünler mi? Bir şey mi yaptık?",
+        "envy": "Bence diğer aileler hafta içi pizza yiyor.",
+        "ennui": "Akşam yemeği. Vay. Ne heyecan.",
+        "embarrassment": "Babam maymun sesi yapacak. Herkesin içinde."
+      }
+    },
+    "school": {
+      "name": "Okulda ilk gün",
+      "thoughts": {
+        "joy": "Yeni sınıf, yeni arkadaşlar! Kocaman gülümse!",
+        "sadness": "Burada kimse bizi tanımıyor.",
+        "anger": "Niye herkes bize bakıyor? Başka yere bakın!",
+        "fear": "Öğretmen bizi kaldıracak. Biliyorum.",
+        "disgust": "O ayakkabı o ceketle? Gerçekten mi?",
+        "anxiety": "Tanışma konuşmasını 47 kez çalıştık. Yetti mi?",
+        "envy": "Herkesin çoktan en yakın arkadaşı var.",
+        "ennui": "Zil çalınca uyandırın.",
+        "embarrassment": "Sesimiz çatladı. Bütün sınıfın önünde."
+      }
+    },
+    "bridge": {
+      "name": "Köprüde arkadaşlar",
+      "thoughts": {
+        "joy": "Arkadaşlar, gün batımı, köprü. Bunu sonsuza dek sakla!",
+        "sadness": "Seneye başka okula gidebilirler...",
+        "anger": "Bize sormadan plan mı yapmışlar?!",
+        "fear": "Suya çok yakın duruyoruz.",
+        "disgust": "Lütfen kimse o filtreyle fotoğraf çekmesin.",
+        "anxiety": "Bizi hâlâ seviyorlar mı? Tam zamanında gül!",
+        "envy": "Şu ikisi ne kadar yakın. Bizden daha mı yakın?",
+        "ennui": "Köprü işte. Turuncu. Geçelim.",
+        "embarrassment": "Bize el sallamayan birine el salladık."
+      }
+    }
+  }
+}

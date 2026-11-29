@@ -1,0 +1,66 @@
+[
+  {
+    "id": "hockey",
+    "name": "Hockey game",
+    "movie": 1,
+    "thoughts": {
+      "joy": "Look at that open net! This is going to be the best shot ever!",
+      "sadness": "What if this is the last time we play together...",
+      "anger": "That goalie thinks she can stop us? Shoot it HARD!",
+      "fear": "The ice is slippery. And that puck is really fast!",
+      "disgust": "Ew. Someone else's sweaty helmet smell.",
+      "anxiety": "What if we miss and the coach sees and we never make the team?",
+      "envy": "Her stick is so much cooler than ours.",
+      "ennui": "Ugh. Skating. Again.",
+      "embarrassment": "Everyone is watching. Please don't fall."
+    }
+  },
+  {
+    "id": "dinner",
+    "name": "Family dinner",
+    "movie": 1,
+    "thoughts": {
+      "joy": "Mom and Dad are both here. Tell them a goofy story!",
+      "sadness": "It doesn't taste like home anymore.",
+      "anger": "No dessert unless we eat THAT? Unbelievable!",
+      "fear": "They want to ask about our day. What do we say?!",
+      "disgust": "Broccoli. On the plate. Absolutely not.",
+      "anxiety": "They're being quiet. Are they upset? Did we do something?",
+      "envy": "I bet other families get pizza on weeknights.",
+      "ennui": "Dinner. Wow. Thrilling.",
+      "embarrassment": "Dad is about to do the monkey voice. In public."
+    }
+  },
+  {
+    "id": "school",
+    "name": "First day at school",
+    "movie": 1,
+    "thoughts": {
+      "joy": "New classroom, new friends! Smile big!",
+      "sadness": "Nobody here knows who we are.",
+      "anger": "Why is everybody staring? Look away!",
+      "fear": "The teacher is going to call on us. I just know it.",
+      "disgust": "Those shoes with that jacket? Really?",
+      "anxiety": "We rehearsed our introduction 47 times. Was it enough?",
+      "envy": "Everyone else already has a best friend.",
+      "ennui": "Wake me up when the bell rings.",
+      "embarrassment": "Our voice just cracked. In front of the whole class."
+    }
+  },
+  {
+    "id": "bridge",
+    "name": "Friends by the bridge",
+    "movie": 2,
+    "thoughts": {
+      "joy": "Friends, sunset, bridge. Save this one forever!",
+      "sadness": "They might go to a different school next year...",
+      "anger": "They made plans without asking us?!",
+      "fear": "We are standing very close to that water.",
+      "disgust": "Please tell me nobody is taking pictures with that filter.",
+      "anxiety": "Do they still like us? Laugh at exactly the right time!",
+      "envy": "Look how close those two are. Closer than with us?",
+      "ennui": "It's a bridge. It's orange. Moving on.",
+      "embarrassment": "We waved at someone who wasn't waving at us."
+    }
+  }
+]

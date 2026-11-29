@@ -1,0 +1,111 @@
+/* Each emotion moves in a way that matches its personality (class: emo-<id>). */
+[class*="emo-"] { transform-origin: 50% 100%; }
+
+/* Joy: happy bounces */
+@keyframes emo-joy {
+  0%, 100% { transform: translateY(0) rotate(0); }
+  25% { transform: translateY(-14px) rotate(-6deg) scale(1.05); }
+  50% { transform: translateY(0) scale(1.08, 0.93); }
+  75% { transform: translateY(-9px) rotate(6deg); }
+}
+/* Sadness: slow, heavy sway */
+@keyframes emo-sadness {
+  0%, 100% { transform: translateY(0) rotate(0); }
+  50% { transform: translateY(7px) rotate(-7deg) scale(1.02, 0.94); }
+}
+/* Anger: builds up, then shakes */
+@keyframes emo-anger {
+  0%, 45%, 100% { transform: translateX(0) scale(1); }
+  55% { transform: translateX(-6px) scale(1.08); }
+  60% { transform: translateX(6px) scale(1.12); }
+  65% { transform: translateX(-6px) scale(1.14) rotate(-3deg); }
+  70% { transform: translateX(6px) scale(1.14) rotate(3deg); }
+  75% { transform: translateX(-4px) scale(1.1); }
+  82% { transform: translateX(3px) scale(1.04); }
+}
+/* Fear: trembles and jumps */
+@keyframes emo-fear {
+  0%, 40%, 100% { transform: translate(0, 0) rotate(0); }
+  45% { transform: translate(-3px, -12px) rotate(-5deg); }
+  50% { transform: translate(3px, -10px) rotate(5deg); }
+  55% { transform: translate(-3px, -6px) rotate(-4deg); }
+  60% { transform: translate(3px, -2px) rotate(4deg); }
+  65% { transform: translate(-2px, 0) rotate(-2deg); }
+  70% { transform: translate(2px, 0) rotate(2deg); }
+}
+/* Disgust: leans away */
+@keyframes emo-disgust {
+  0%, 100% { transform: translateX(0) rotate(0); }
+  40%, 65% { transform: translateX(8px) rotate(12deg) scale(0.96); }
+}
+/* Anxiety: never sits still */
+@keyframes emo-anxiety {
+  0%, 100% { transform: translate(0, 0) rotate(0); }
+  20% { transform: translate(-4px, -3px) rotate(-4deg); }
+  40% { transform: translate(4px, 1px) rotate(3deg) scale(1.05); }
+  60% { transform: translate(-2px, -5px) rotate(-2deg); }
+  80% { transform: translate(3px, -1px) rotate(4deg) scale(0.97); }
+}
+/* Envy: stretches up to get a better look */
+@keyframes emo-envy {
+  0%, 100% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-11px) scale(0.94, 1.14); }
+}
+/* Ennui: slowly melts down */
+@keyframes emo-ennui {
+  0%, 100% { transform: skewX(0) scale(1); }
+  55%, 75% { transform: skewX(-8deg) scale(1.08, 0.84); }
+}
+/* Embarrassment: shrinks and tries to hide */
+@keyframes emo-embarrassment {
+  0%, 25%, 100% { transform: scale(1) rotate(0); }
+  45%, 70% { transform: translateY(8px) scale(0.78) rotate(-10deg); }
+}
+
+.emo-joy { animation: emo-joy 1.4s ease-in-out infinite; }
+.emo-sadness { animation: emo-sadness 4s ease-in-out infinite; }
+.emo-anger { animation: emo-anger 2.2s ease-in-out infinite; }
+.emo-fear { animation: emo-fear 2s ease-in-out infinite; }
+.emo-disgust { animation: emo-disgust 3.4s ease-in-out infinite; }
+.emo-anxiety { animation: emo-anxiety 0.7s ease-in-out infinite; }
+.emo-envy { animation: emo-envy 2.6s ease-in-out infinite; }
+.emo-ennui { animation: emo-ennui 5s ease-in-out infinite; }
+.emo-embarrassment { animation: emo-embarrassment 3.8s ease-in-out infinite; }
+
+/* A bigger "pop" when the character is clicked */
+@keyframes react-pop {
+  0% { transform: scale(1) rotate(0); }
+  35% { transform: scale(1.22) rotate(-5deg); }
+  65% { transform: scale(0.94) rotate(4deg); }
+  100% { transform: scale(1) rotate(0); }
+}
+.react-pop { animation: react-pop 0.6s ease-out; }
+
+/* Little effects around the character: sparkles, tears, flames... */
+@keyframes fx-rise {
+  0% { transform: translateY(20px) scale(0.5); opacity: 0; }
+  25% { opacity: 1; }
+  100% { transform: translateY(-70px) scale(1.15); opacity: 0; }
+}
+@keyframes fx-fall {
+  0% { transform: translateY(-20px); opacity: 0; }
+  25% { opacity: 1; }
+  100% { transform: translateY(80px); opacity: 0; }
+}
+@keyframes fx-flash {
+  0%, 100% { transform: scale(0.6) rotate(-12deg); opacity: 0; }
+  50% { transform: scale(1.25) rotate(12deg); opacity: 1; }
+}
+@keyframes fx-drift {
+  0% { transform: translate(-14px, 8px); opacity: 0; }
+  50% { opacity: 0.9; }
+  100% { transform: translate(24px, -30px); opacity: 0; }
+}
+.fx-rise { animation: fx-rise 2s ease-out infinite; }
+.fx-fall { animation: fx-fall 2.4s ease-in infinite; }
+.fx-flash { animation: fx-flash 1.1s ease-in-out infinite; }
+.fx-drift { animation: fx-drift 3.6s ease-in-out infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  [class*="emo-"], .react-pop, [class*="fx-"] { animation: none; }
+}

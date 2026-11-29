@@ -1,0 +1,56 @@
+/* ---------- Through Riley's eyes ---------- */
+
+.eyes-vignette { box-shadow: inset 0 0 70px 24px rgb(0 0 0 / 0.75); border-radius: inherit; }
+
+/* eyelids open when the view appears, and again on every blink */
+.eyelid {
+  position: absolute;
+  left: -10%;
+  width: 120%;
+  height: 62%;
+  background: #12070f;
+  pointer-events: none;
+  animation: eyelid 0.75s ease-in-out both;
+}
+.eyelid-top { top: 0; border-radius: 0 0 50% 50% / 0 0 28% 28%; --open: -104%; }
+.eyelid-bottom { bottom: 0; border-radius: 50% 50% 0 0 / 28% 28% 0 0; --open: 104%; }
+@keyframes eyelid {
+  0%, 25% { transform: translateY(0); }
+  100% { transform: translateY(var(--open)); }
+}
+
+/* how each emotion makes the world look and move */
+.eyes-joy { filter: saturate(1.45) brightness(1.08); animation: eyes-bounce 1.6s ease-in-out infinite; }
+.eyes-sadness { filter: saturate(0.45) brightness(0.8) blur(1px); animation: eyes-droop 6s ease-in-out infinite; }
+.eyes-anger { filter: contrast(1.35) saturate(1.5) sepia(0.35) hue-rotate(-30deg); animation: eyes-shake 0.28s linear infinite; }
+.eyes-fear { filter: brightness(0.65) contrast(1.2); animation: eyes-tremble 0.18s linear infinite; }
+.eyes-disgust { filter: sepia(0.5) hue-rotate(45deg) saturate(1.3); animation: eyes-lean 4s ease-in-out infinite; }
+.eyes-anxiety { filter: saturate(1.25) contrast(1.15); animation: eyes-dart 1.3s steps(5) infinite; }
+.eyes-envy { filter: saturate(1.5) hue-rotate(-12deg); animation: eyes-zoom 4s ease-in-out infinite; }
+.eyes-ennui { filter: grayscale(0.8) brightness(0.8) blur(0.6px); animation: eyes-droop 9s ease-in-out infinite; }
+.eyes-embarrassment { filter: saturate(0.9) brightness(1.05); animation: eyes-peek 3.2s ease-in-out infinite; }
+
+/* the picture is scaled up a little so moving it never shows an empty edge */
+@keyframes eyes-bounce { 0%, 100% { transform: scale(1.06) translateY(0); } 50% { transform: scale(1.06) translateY(-8px); } }
+@keyframes eyes-droop { 0%, 100% { transform: scale(1.08) translateY(-6px); } 50% { transform: scale(1.08) translateY(10px); } }
+@keyframes eyes-shake { 0%, 100% { transform: scale(1.07) translate(0, 0); } 25% { transform: scale(1.07) translate(-5px, 2px); } 75% { transform: scale(1.07) translate(5px, -2px); } }
+@keyframes eyes-tremble { 0%, 100% { transform: scale(1.05) translate(0, 0); } 50% { transform: scale(1.05) translate(2px, -3px); } }
+@keyframes eyes-lean { 0%, 100% { transform: scale(1.04) rotate(0deg); } 50% { transform: scale(1.1) rotate(-3deg); } }
+@keyframes eyes-dart { 0%, 100% { transform: scale(1.18) translate(0, 0); } 25% { transform: scale(1.18) translate(4%, -2%); } 50% { transform: scale(1.18) translate(-5%, 1%); } 75% { transform: scale(1.18) translate(2%, 3%); } }
+@keyframes eyes-zoom { 0%, 100% { transform: scale(1.02); } 50% { transform: scale(1.28); } }
+@keyframes eyes-peek { 0%, 100% { transform: scale(1.08) translateY(0); } 45%, 60% { transform: scale(1.12) translateY(16%); } }
+
+/* small movements inside the scenes */
+.riley-idle { animation: riley-idle 3s ease-in-out infinite; }
+.riley-wave { animation: riley-wave 0.9s ease-in-out infinite; transform-box: fill-box; transform-origin: 0 100%; }
+.riley-puck { animation: riley-puck 2s ease-in infinite; transform-box: fill-box; transform-origin: center; }
+.riley-stick { animation: riley-stick 2s ease-in-out infinite; transform-box: fill-box; transform-origin: 100% 100%; }
+@keyframes riley-idle { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+@keyframes riley-wave { 0%, 100% { transform: rotate(-14deg); } 50% { transform: rotate(16deg); } }
+@keyframes riley-puck { 0%, 20% { transform: translate(0, 0) scale(1); } 65%, 80% { transform: translate(80px, -112px) scale(0.5); } 100% { transform: translate(0, 0) scale(1); } }
+@keyframes riley-stick { 0%, 100% { transform: rotate(0deg); } 22% { transform: rotate(9deg); } 40% { transform: rotate(-8deg); } }
+
+@media (prefers-reduced-motion: reduce) {
+  [class*='eyes-'], .eyelid, .riley-idle, .riley-wave, .riley-puck, .riley-stick { animation: none !important; }
+  .eyelid { display: none; }
+}

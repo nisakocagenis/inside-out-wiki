@@ -1,0 +1,141 @@
+[
+  {
+    "id": "family-island",
+    "name": "Family Island",
+    "type": "Island of Personality",
+    "color": "#F59E0B",
+    "description": "Built on Riley's love for her parents and their silly traditions. It is the biggest island of her personality in the first movie, but it shrinks to the smallest in the sequel as she grows up.",
+    "movies": [
+      1,
+      2
+    ]
+  },
+  {
+    "id": "goofball-island",
+    "name": "Goofball Island",
+    "type": "Island of Personality",
+    "color": "#F472B6",
+    "description": "An island full of toys, silly things and a big clown face. It is powered by the moments when Riley was at her goofiest.",
+    "movies": [
+      1,
+      2
+    ]
+  },
+  {
+    "id": "hockey-island",
+    "name": "Hockey Island",
+    "type": "Island of Personality",
+    "color": "#38BDF8",
+    "description": "Decorated with hockey equipment and standing in the middle of the islands. It grows from Riley's love for the game.",
+    "movies": [
+      1,
+      2
+    ]
+  },
+  {
+    "id": "friendship-island",
+    "name": "Friendship Island",
+    "type": "Island of Personality",
+    "color": "#34D399",
+    "description": "A fairground-like island made from Riley's bond with her friends, with a stage and string lights. It crumbles when she feels far from them.",
+    "movies": [
+      1,
+      2
+    ]
+  },
+  {
+    "id": "honesty-island",
+    "name": "Honesty Island",
+    "type": "Island of Personality",
+    "color": "#F0ABFC",
+    "description": "Full of scales and gavels, with a courthouse on top of a hill. It comes from the times Riley told the truth.",
+    "movies": [
+      1,
+      2
+    ]
+  },
+  {
+    "id": "boy-band-island",
+    "name": "Boy Band Island",
+    "type": "Island of Personality",
+    "color": "#FB7185",
+    "movies": [
+      1
+    ],
+    "description": "A glittering stage island that appears at the end of the first movie, built on Riley's crush on a boy band. In the sequel it has broken up."
+  },
+  {
+    "id": "tragic-vampire-romance-island",
+    "name": "Tragic Vampire Romance Island",
+    "type": "Island of Personality",
+    "color": "#A78BFA",
+    "movies": [
+      1
+    ],
+    "description": "A moody island with a spooky castle that pops up at the end of the first movie as Riley grows up. It is gone by the sequel."
+  },
+  {
+    "id": "headquarters",
+    "name": "Headquarters",
+    "type": "Control center",
+    "movie": 1,
+    "color": "#FACC15",
+    "description": "The control room of Riley's mind. The emotions stand at a console, watch Riley's life through her eyes and push buttons to make her react. Core memories are stored in a special holder here."
+  },
+  {
+    "id": "long-term-memory",
+    "name": "Long-Term Memory",
+    "type": "Storage",
+    "movie": 1,
+    "color": "#60A5FA",
+    "description": "A huge maze of shelves that stretches for miles. Each night, memory orbs are sent here by tube to be stored for the long run."
+  },
+  {
+    "id": "imagination-land",
+    "name": "Imagination Land",
+    "type": "Land",
+    "movie": 1,
+    "color": "#C084FC",
+    "description": "A place where Riley's imagination runs wild, with a cloud town, a Cloud Land and a French-fry forest."
+  },
+  {
+    "id": "memory-dump",
+    "name": "The Memory Dump",
+    "type": "Dark pit",
+    "movie": 1,
+    "color": "#475569",
+    "description": "A deep pit where faded memories go to be forgotten. Workers sweep up the gray orbs and drop them down for good."
+  },
+  {
+    "id": "abstract-thought",
+    "name": "Abstract Thought",
+    "type": "Strange zone",
+    "movie": 1,
+    "color": "#F43F5E",
+    "description": "A room where characters turn into shapes, from 3D into 2D, then into simple lines and finally into pure ideas."
+  },
+  {
+    "id": "sense-of-self",
+    "name": "Sense of Self",
+    "type": "Core of the mind",
+    "movie": 2,
+    "color": "#F9A8D4",
+    "description": "A glowing tree-like structure in Riley's mind. Each belief she holds becomes a bright filament that grows into a part of who she is."
+  },
+  {
+    "id": "belief-system",
+    "name": "Belief System",
+    "type": "Garden",
+    "movie": 2,
+    "color": "#4ADE80",
+    "description": "A grove of glowing strands, each one a belief Riley has about herself. Joy plants a new one every time Riley feels good about who she is."
+  },
+  {
+    "id": "back-of-the-mind",
+    "name": "The Back of the Mind",
+    "type": "Storage",
+    "movie": 2,
+    "color": "#818CF8",
+    "description": "The place where banished feelings and thoughts are pushed away. Joy and the old emotions end up here when Anxiety takes control."
+  }
+]
