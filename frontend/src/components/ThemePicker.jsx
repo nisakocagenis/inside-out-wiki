@@ -43,7 +43,7 @@ export default function ThemePicker({ theme, onChange }) {
       </button>
 
       {open && (
-        <div className="animate-fade-in absolute right-3 top-full z-50 mt-2 w-[min(320px,calc(100vw-1.5rem))] rounded-2xl bg-panel p-3 shadow-2xl ring-1 ring-white/20">
+        <div className="animate-fade-in absolute right-3 top-full z-50 mt-2 max-h-[calc(100svh-6rem)] w-[min(320px,calc(100vw-1.5rem))] overflow-y-auto rounded-2xl bg-panel p-3 shadow-2xl ring-1 ring-white/20">
           <p className="mb-2 text-xs font-bold uppercase tracking-wider text-white/60">{t('Choose a theme')}</p>
           <div className="grid grid-cols-3 gap-2">
             <Option selected={!theme} onClick={() => choose('')} label={t('Original')}>

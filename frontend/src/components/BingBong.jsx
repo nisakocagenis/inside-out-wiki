@@ -85,7 +85,7 @@ export default function BingBong() {
       </div>
 
       {playing && (
-        <div className="animate-fade-in fixed right-4 top-20 z-[45] w-[min(360px,calc(100vw-2rem))] rounded-2xl bg-panel p-3 shadow-2xl ring-2 ring-pink-400 sm:bottom-4 sm:top-auto">
+        <div className="animate-fade-in fixed right-4 top-20 z-[45] max-h-[calc(100svh-6rem)] w-[min(360px,calc(100vw-2rem))] overflow-y-auto rounded-2xl bg-panel p-3 shadow-2xl ring-2 ring-pink-400 sm:bottom-4 sm:top-auto sm:max-h-[calc(100svh-2rem)]">
           <div className="mb-2 flex items-center justify-between gap-2">
             <p className="text-sm font-extrabold">{t('🎵 Inside Out soundtrack')}</p>
             <button
