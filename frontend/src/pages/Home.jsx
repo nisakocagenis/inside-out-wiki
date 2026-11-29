@@ -4,6 +4,7 @@ import { getEmotions } from '../services/api'
 import EmotionAvatar from '../components/EmotionAvatar'
 import Loader from '../components/Loader'
 import ErrorMessage from '../components/ErrorMessage'
+import Reveal from '../components/Reveal'
 import { t, getLanguage } from '../i18n'
 
 const sections = [
@@ -19,12 +20,13 @@ export default function Home() {
 
   return (
     <div>
-      <section className="py-10 text-center">
+      {/* the welcome fills the first screen and sits in its middle; the rest appears on scrolling */}
+      <section className="relative -mt-8 flex min-h-[calc(100svh-73px)] flex-col items-center justify-center pb-20 pt-8 text-center lg:min-h-[calc(100svh-61px)]">
         {loading && <Loader text={t('Loading emotions…')} />}
         {error && <ErrorMessage message={error} />}
 
         {/* All nine emotions; each picture links to the emotion's own page */}
-        <div className="mx-auto mb-6 flex max-w-4xl flex-wrap justify-center gap-3">
+        <div className="mb-8 flex max-w-4xl flex-wrap justify-center gap-3">
           {(data?.results || []).map((e, i) => (
             <Link
               key={e.id}
@@ -61,18 +63,26 @@ export default function Home() {
         >
           {t('Create a memory ✨')}
         </Link>
+
+        <button
+          onClick={() => document.getElementById('sections')?.scrollIntoView({ behavior: 'smooth', block: 'center' })}
+          className="absolute bottom-4 left-1/2 flex -translate-x-1/2 flex-col items-center whitespace-nowrap text-sm font-bold text-white/70 hover:text-white"
+        >
+          {t('Scroll to explore')}
+          <span aria-hidden="true" className="animate-bounce text-2xl">
+            ↓
+          </span>
+        </button>
       </section>
 
-      <section className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-        {sections.map((s) => (
-          <Link
-            key={s.to}
-            to={s.to}
-            className="rounded-2xl bg-panel/80 p-6 ring-1 ring-white/10 transition hover:-translate-y-1 hover:ring-yellow-400"
-          >
-            <h2 className="text-xl font-extrabold">{t(s.title)}</h2>
-            <p className="mt-1 text-sm text-white/65">{t(s.text)}</p>
-          </Link>
+      <section id="sections" className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        {sections.map((s, i) => (
+          <Reveal key={s.to} delay={i * 120} className="grid">
+            <Link to={s.to} className="rounded-2xl bg-panel/80 p-6 ring-1 ring-white/10 transition hover:-translate-y-1 hover:ring-yellow-400">
+              <h2 className="text-xl font-extrabold">{t(s.title)}</h2>
+              <p className="mt-1 text-sm text-white/65">{t(s.text)}</p>
+            </Link>
+          </Reveal>
         ))}
       </section>
     </div>

@@ -67,6 +67,13 @@ body {
 /* a memory that has faded loses all of its colors */
 .memory-faded { filter: grayscale(1) brightness(0.75); }
 
+/* content that appears when it is scrolled into view (<Reveal>) */
+.reveal { opacity: 0; translate: 0 40px; transition: opacity 0.7s ease, translate 0.7s ease; }
+.reveal-shown { opacity: 1; translate: 0 0; }
+@media (prefers-reduced-motion: reduce) {
+  .reveal { opacity: 1; translate: 0 0; transition: none; }
+}
+
 /* ---------- Forgetting a memory for good ---------- */
 .forget-hole {
   position: absolute;

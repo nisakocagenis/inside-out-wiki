@@ -39,6 +39,7 @@ export default {
   "Turn your own photos into memory orbs.": "Kendi fotoğraflarını anı kürelerine dönüştür.",
   "Inside Out follows Riley and the emotions living in her head: Joy, Sadness, Anger, Fear and Disgust. In the sequel, new feelings like Anxiety arrive as she grows up. This wiki lets you explore the movies, the emotions and the places in her mind, and even store your own memories as glowing orbs.": "Ters Yüz, Riley’yi ve zihninde yaşayan duyguları anlatır: Neşe, Üzüntü, Öfke, Korku ve Tiksinti. Devam filminde Riley büyürken Kaygı gibi yeni duygular gelir. Bu wikide filmleri, duyguları ve zihnindeki mekânları keşfedebilir, kendi anılarını da parlayan küreler olarak saklayabilirsin.",
   "Create a memory ✨": "Bir anı oluştur ✨",
+  "Scroll to explore": "Keşfetmek için kaydır",
   "Loading movies…": "Filmler yükleniyor…",
   "The two Disney/Pixar films about Riley and her emotions.": "Riley ve duygularını anlatan iki Disney/Pixar filmi.",
   "Search movies by title…": "Film adına göre ara…",
