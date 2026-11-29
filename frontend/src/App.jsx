@@ -3,6 +3,8 @@ import { useEffect, useRef, useState } from 'react'
 import { t, getLanguage, setLanguage } from './i18n'
 import Navbar from './components/Navbar'
 import RoomBackground from './components/RoomBackground'
+import ThemeAmbience from './components/ThemeAmbience'
+import { getTheme, saveTheme } from './utils/theme'
 import Footer from './components/Footer'
 import BingBong from './components/BingBong'
 import Home from './pages/Home'
@@ -42,6 +44,13 @@ function NotFound() {
 export default function App() {
   const [language, setCurrent] = useState(getLanguage)
 
+  const [theme, setTheme] = useState(getTheme)
+
+  function changeTheme(next) {
+    saveTheme(next)
+    setTheme(next)
+  }
+
   function changeLanguage(next) {
     setLanguage(next)
     setCurrent(next)
@@ -51,8 +60,9 @@ export default function App() {
     // the key remounts the page on a language change, so all texts and data reload
     <div key={language} className="flex min-h-screen flex-col">
       <RoomBackground />
+      <ThemeAmbience theme={theme} />
       <ScrollToTop />
-      <Navbar language={language} onLanguageChange={changeLanguage} />
+      <Navbar language={language} onLanguageChange={changeLanguage} theme={theme} onThemeChange={changeTheme} />
       <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-8">
         <Routes>
           <Route path="/" element={<Home />} />

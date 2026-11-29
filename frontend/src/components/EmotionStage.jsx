@@ -1,18 +1,6 @@
 import { useState } from 'react'
+import { EMOTION_EFFECTS } from '../utils/emotionEffects'
 import { t } from '../i18n'
-
-// The effect that floats around each character, and how it moves
-const EFFECTS = {
-  joy: { symbol: '✦', motion: 'fx-rise' },
-  sadness: { symbol: '💧', motion: 'fx-fall' },
-  anger: { symbol: '🔥', motion: 'fx-rise' },
-  fear: { symbol: '❗', motion: 'fx-flash' },
-  disgust: { symbol: '〰️', motion: 'fx-drift' },
-  anxiety: { symbol: '⚡', motion: 'fx-flash' },
-  envy: { symbol: '✨', motion: 'fx-flash' },
-  ennui: { symbol: 'z', motion: 'fx-drift' },
-  embarrassment: { symbol: '💗', motion: 'fx-rise' },
-}
 
 // Fixed positions (in %) around the picture so the effects do not cover the face
 const SPOTS = [
@@ -25,7 +13,7 @@ const SPOTS = [
  */
 export default function EmotionStage({ emotion }) {
   const [reactions, setReactions] = useState(0) // restarts the "pop" on every click
-  const effect = EFFECTS[emotion.id]
+  const effect = EMOTION_EFFECTS[emotion.id]
 
   return (
     <div className="relative mx-auto w-[200px] shrink-0 sm:w-[240px]">

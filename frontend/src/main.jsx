@@ -5,6 +5,7 @@ import './index.css'
 import './emotions.css'
 import './islands.css'
 import './riley.css'
+import './themes.css'
 import App from './App.jsx'
 
 createRoot(document.getElementById('root')).render(

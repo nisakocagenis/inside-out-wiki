@@ -33,6 +33,7 @@ Both are requested in the visitor's language: TMDB with `language=tr-TR`, our AP
 - **Memory Dump:** a deleted memory turns gray and travels to the dump. It can be brought back, or forgotten forever after a warning.
 - **Headquarters:** press an emotion's button, pick an island of personality (it comes alive), send it a memory, look through Riley's eyes, get an idea, put Riley to sleep or set off the puberty alarm.
 - **Bing Bong** wanders along every page and plays the soundtrack (Spotify embed).
+- **Emotion themes:** pick an emotion in the navbar and the whole site takes its colors.
 - **EN / TR** language switch, responsive layout, keyboard support and reduced-motion support.
 
 Memories are stored only in the visitor's browser (IndexedDB). Sounds are generated with the Web Audio API.

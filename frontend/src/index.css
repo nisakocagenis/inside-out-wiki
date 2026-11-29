@@ -16,7 +16,7 @@ body,
 
 body {
   margin: 0;
-  background: #1b1040; /* the room picture is drawn by <RoomBackground /> */
+  background: var(--room-bg, #1b1040); /* the room picture is drawn by <RoomBackground /> */
   color: #f4f1ff;
   font-family: var(--font-display);
 }

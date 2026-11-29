@@ -48,7 +48,7 @@ export default function EmotionDetail() {
         aria-modal="true"
         aria-label={e ? e.name : t('Emotion details')}
         className="relative max-h-[92vh] w-full max-w-3xl overflow-y-auto rounded-3xl p-6 ring-1 ring-white/15 sm:p-8"
-        style={{ background: `linear-gradient(145deg, ${e?.color || '#6d5bd0'}55, #261a63 60%, #1d1250)` }}
+        style={{ background: `linear-gradient(145deg, ${e?.color || '#6d5bd0'}55, var(--color-panel) 60%, var(--color-night-2))` }}
       >
         <button
           onClick={close}

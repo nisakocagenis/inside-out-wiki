@@ -1,0 +1,72 @@
+/* ---------- Emotion themes ----------
+   <html data-theme="sadness"> swaps the color tokens used by the whole site:
+   the backgrounds (night, night-2, panel), the accent (Tailwind's yellow) and
+   the color washed over the room picture. Without the attribute the original
+   Headquarters colors stay. */
+html[data-theme='joy'] {
+  --color-night: #2a1c05; --color-night-2: #46300a; --color-panel: #5a400e;
+  --color-yellow-400: #fde047; --color-yellow-300: #fef08a;
+  --theme-tint: #e8a800; --room-bg: #3a2807;
+}
+html[data-theme='sadness'] {
+  --color-night: #07142e; --color-night-2: #0e2650; --color-panel: #14336b;
+  --color-yellow-400: #8cc8ff; --color-yellow-300: #c2e2ff;
+  --theme-tint: #1563c9; --room-bg: #0a1b3d;
+}
+html[data-theme='anger'] {
+  --color-night: #260707; --color-night-2: #45100f; --color-panel: #5c1715;
+  --color-yellow-400: #ff8a75; --color-yellow-300: #ffb8aa;
+  --theme-tint: #cc2418; --room-bg: #350b0a;
+}
+html[data-theme='fear'] {
+  --color-night: #1c0b2e; --color-night-2: #32164f; --color-panel: #451f6b;
+  --color-yellow-400: #d6adff; --color-yellow-300: #e9d5ff;
+  --theme-tint: #8a35d6; --room-bg: #270f40;
+}
+html[data-theme='disgust'] {
+  --color-night: #0a2110; --color-night-2: #12391b; --color-panel: #1a4b26;
+  --color-yellow-400: #a3e635; --color-yellow-300: #d9f99d;
+  --theme-tint: #2f9427; --room-bg: #0e2c16;
+}
+html[data-theme='anxiety'] {
+  --color-night: #2a1204; --color-night-2: #48220a; --color-panel: #60300f;
+  --color-yellow-400: #ffab5e; --color-yellow-300: #ffd0a8;
+  --theme-tint: #ee6c00; --room-bg: #371906;
+}
+html[data-theme='envy'] {
+  --color-night: #04201f; --color-night-2: #093837; --color-panel: #0e4b49;
+  --color-yellow-400: #5eead4; --color-yellow-300: #a7f3e6;
+  --theme-tint: #079a96; --room-bg: #062b2a;
+}
+html[data-theme='ennui'] {
+  --color-night: #0f0f2b; --color-night-2: #1c1c46; --color-panel: #28285c;
+  --color-yellow-400: #b0b3ff; --color-yellow-300: #d4d6ff;
+  --theme-tint: #44479c; --room-bg: #15153a;
+}
+html[data-theme='embarrassment'] {
+  --color-night: #2b0a1c; --color-night-2: #4a1431; --color-panel: #611d41;
+  --color-yellow-400: #ff9fca; --color-yellow-300: #ffcbe1;
+  --theme-tint: #d63b79; --room-bg: #390e26;
+}
+
+/* recolors the room picture while keeping its light and shade */
+.room-tint { position: absolute; inset: 0; mix-blend-mode: color; background: var(--theme-tint, transparent); opacity: 0.85; transition: background-color 0.6s; }
+html:not([data-theme]) .room-tint { display: none; }
+
+/* little signs of the emotion drifting behind the page */
+.ambience { position: fixed; bottom: -8vh; animation: ambience-rise linear infinite; opacity: 0; }
+.ambience-fall { bottom: auto; top: -8vh; animation-name: ambience-fall; }
+@keyframes ambience-rise {
+  0% { transform: translate(0, 0) rotate(0deg); opacity: 0; }
+  15%, 80% { opacity: 0.4; }
+  100% { transform: translate(30px, -112vh) rotate(40deg); opacity: 0; }
+}
+@keyframes ambience-fall {
+  0% { transform: translate(0, 0); opacity: 0; }
+  15%, 80% { opacity: 0.4; }
+  100% { transform: translate(-20px, 112vh); opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ambience { display: none; }
+  .room-tint { transition: none; }
+}

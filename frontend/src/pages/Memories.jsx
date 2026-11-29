@@ -144,7 +144,7 @@ function FilterChip({ active, onClick, color, children }) {
       className={`rounded-full px-4 py-1.5 text-sm font-bold transition ${
         active ? 'text-night' : 'bg-white/10 hover:bg-white/20'
       }`}
-      style={active ? { background: color || '#FACC15' } : undefined}
+      style={active ? { background: color || 'var(--color-yellow-400)' } : undefined}
     >
       {children}
     </button>

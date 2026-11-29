@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { NavLink, Link } from 'react-router-dom'
+import ThemePicker from './ThemePicker'
 import { t } from '../i18n'
 
 const links = [
@@ -10,7 +11,7 @@ const links = [
   { to: '/memories', label: 'My Memories' },
 ]
 
-export default function Navbar({ language, onLanguageChange }) {
+export default function Navbar({ language, onLanguageChange, theme, onThemeChange }) {
   const [open, setOpen] = useState(false) // mobile menu
 
   const linkClass = ({ isActive }) =>
@@ -21,13 +22,14 @@ export default function Navbar({ language, onLanguageChange }) {
   return (
     <header className="sticky top-0 z-40 border-b border-white/10 bg-night/80 backdrop-blur">
       <nav className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3">
-        <Link to="/" className="flex items-center gap-2 text-lg font-extrabold">
-          <span className="h-6 w-6 rounded-full bg-gradient-to-br from-yellow-300 to-blue-500" />
+        <Link to="/" className="flex items-center gap-2 whitespace-nowrap text-base font-extrabold sm:text-lg">
+          {/* the dot is left out on the narrowest phones so the name stays on one line */}
+          <span className="hidden h-6 w-6 rounded-full bg-gradient-to-br from-yellow-300 to-blue-500 min-[360px]:block" />
           {t('Inside Out Wiki')}
         </Link>
 
-        <div className="flex items-center gap-2">
-          <div className="hidden gap-1 md:flex">
+        <div className="flex items-center gap-1.5 sm:gap-2">
+          <div className="hidden gap-1 lg:flex">
             {links.map((l) => (
               <NavLink key={l.to} to={l.to} end={l.end} className={linkClass}>
                 {t(l.label)}
@@ -35,10 +37,11 @@ export default function Navbar({ language, onLanguageChange }) {
             ))}
           </div>
 
+          <ThemePicker theme={theme} onChange={onThemeChange} />
           <LanguageSwitch language={language} onChange={onLanguageChange} />
 
           <button
-            className="rounded-lg p-2 text-2xl md:hidden"
+            className="rounded-lg px-1 py-2 text-2xl lg:hidden sm:px-2"
             onClick={() => setOpen(!open)}
             aria-label={t('Toggle menu')}
           >
@@ -48,7 +51,7 @@ export default function Navbar({ language, onLanguageChange }) {
       </nav>
 
       {open && (
-        <div className="flex flex-col gap-1 px-4 pb-3 md:hidden">
+        <div className="flex flex-col gap-1 px-4 pb-3 lg:hidden">
           {links.map((l) => (
             <NavLink key={l.to} to={l.to} end={l.end} className={linkClass} onClick={() => setOpen(false)}>
               {t(l.label)}

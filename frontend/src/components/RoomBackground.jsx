@@ -32,7 +32,7 @@ export default function RoomBackground() {
   }, [])
 
   return (
-    <div aria-hidden="true" className="pointer-events-none fixed inset-0 -z-10 overflow-hidden" style={{ background: '#1b1040' }}>
+    <div aria-hidden="true" className="pointer-events-none fixed inset-0 -z-10 isolate overflow-hidden" style={{ background: '#1b1040' }}>
       <svg className="h-full w-full" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
         <defs>
           <linearGradient id="room-wall" x1="0" y1="0" x2="0" y2="1">
@@ -155,6 +155,7 @@ export default function RoomBackground() {
         {/* keeps text readable */}
         <rect width="1600" height="900" fill="url(#room-vignette)" />
       </svg>
+      <div className="room-tint" /> {/* color of the emotion theme */}
     </div>
   )
 }

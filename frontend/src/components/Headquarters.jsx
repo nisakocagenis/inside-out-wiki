@@ -65,7 +65,7 @@ export default function Headquarters() {
     >
       <div
         className={`overflow-hidden rounded-3xl ring-1 ring-white/10 ${room.shaking ? 'animate-shake' : ''}`}
-        style={{ background: 'linear-gradient(180deg, #2a1a5e, #170d3a)' }}
+        style={{ background: 'linear-gradient(180deg, var(--color-panel), var(--color-night))' }}
       >
         <svg
           ref={sceneRef}
