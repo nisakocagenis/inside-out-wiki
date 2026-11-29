@@ -162,26 +162,6 @@ export default function RileyView({ emotions, memories, startEmotionId, onClose 
                 {t('Next →')}
               </button>
             </div>
-
-            {/* small pictures to jump to any item */}
-            <div className="mt-2 flex gap-2 overflow-x-auto p-1">
-              {list.map((x, i) => (
-                <button
-                  key={x.id}
-                  onClick={() => show(i)}
-                  title={x.name || x.title || t('Scene {n}', { n: i + 1 })}
-                  aria-label={x.name || x.title || t('Scene {n}', { n: i + 1 })}
-                  className={`h-14 w-24 shrink-0 overflow-hidden rounded-lg bg-white/10 text-[11px] font-bold transition ${
-                    i === index ? 'ring-3 ring-yellow-400' : 'opacity-60 hover:opacity-100'
-                  }`}
-                >
-                  {source === 'film' && <img src={`${IMG_BASE}/w300${x.path}`} alt="" loading="lazy" className="h-full w-full object-cover" />}
-                  {source === 'video' && <img src={`https://img.youtube.com/vi/${x.id}/mqdefault.jpg`} alt="" loading="lazy" className="h-full w-full object-cover" />}
-                  {source === 'memory' && <img src={x.image} alt="" className="h-full w-full object-cover" />}
-                  {source === 'moment' && <span className="block p-1">{x.name}</span>}
-                </button>
-              ))}
-            </div>
           </>
         )}
 
