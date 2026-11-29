@@ -40,7 +40,7 @@ export default function Places() {
           className="rounded-full border border-white/20 bg-night-2 px-4 py-2.5"
           aria-label={t('Filter by movie')}
         >
-          <option value="">{t('Both movies')}</option>
+          <option value="">{t('All movies')}</option>
           <option value="1">{t('Inside Out')}</option>
           <option value="2">{t('Inside Out 2')}</option>
         </select>

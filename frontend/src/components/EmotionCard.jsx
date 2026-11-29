@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom'
 import EmotionAvatar from './EmotionAvatar'
-import { movieLabel } from '../utils/movieLabel'
+import MovieBadge from './MovieBadge'
 import { t } from '../i18n'
 
 /** One emotion in the list; clicking it opens its details. */
@@ -20,9 +20,10 @@ export default function EmotionCard({ emotion }) {
         {emotion.name}
       </h3>
       <p className="text-sm text-white/60">{emotion.role}</p>
-      <p className="mt-2 text-xs text-white/50">
-        {movieLabel(emotion.movies)} · {t('voiced by {name}', { name: emotion.voicedBy })}
-      </p>
+      <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-2">
+        <MovieBadge movies={emotion.movies} />
+        <span className="text-xs text-white/50">{t('voiced by {name}', { name: emotion.voicedBy })}</span>
+      </div>
     </Link>
   )
 }

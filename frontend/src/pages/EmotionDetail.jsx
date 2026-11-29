@@ -2,7 +2,7 @@ import { useEffect } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import useFetch from '../hooks/useFetch'
 import { getEmotion, getEmotions } from '../services/api'
-import { movieLabel } from '../utils/movieLabel'
+import MovieBadge from '../components/MovieBadge'
 import EmotionStage from '../components/EmotionStage'
 import EmotionAvatar from '../components/EmotionAvatar'
 import Loader from '../components/Loader'
@@ -71,9 +71,10 @@ export default function EmotionDetail() {
                   {e.name}
                 </h2>
                 <p className="mt-1 text-lg font-bold text-white/85">{e.role}</p>
-                <p className="mt-1 text-sm text-white/60">
-                  {movieLabel(e.movies)} · {t('voiced by {name}', { name: e.voicedBy })}
-                </p>
+                <div className="mt-2 flex flex-wrap items-center justify-center gap-x-3 gap-y-2 sm:justify-start">
+                  <MovieBadge movies={e.movies} />
+                  <span className="text-sm text-white/60">{t('voiced by {name}', { name: e.voicedBy })}</span>
+                </div>
                 <p className="mt-4 leading-relaxed text-white/90">{e.description}</p>
                 <div className="mt-4 flex flex-wrap justify-center gap-2 sm:justify-start">
                   {e.traits.map((trait) => (

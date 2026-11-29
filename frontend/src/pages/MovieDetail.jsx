@@ -62,7 +62,7 @@ export default function MovieDetail() {
           )}
           {trailers.length > 0 && (
             <button
-              onClick={() => document.getElementById('trailer')?.scrollIntoView({ behavior: 'smooth' })}
+              onClick={() => document.getElementById('trailer')?.scrollIntoView({ behavior: 'smooth', block: 'center' })}
               className="mt-5 rounded-full bg-yellow-400 px-6 py-2.5 font-extrabold text-night transition hover:scale-105"
             >
               {t('▶ Watch the trailer')}
