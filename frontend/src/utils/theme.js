@@ -7,6 +7,9 @@ export const THEME_IDS = ['joy', 'sadness', 'anger', 'fear', 'disgust', 'anxiety
 function apply(theme) {
   if (theme) document.documentElement.dataset.theme = theme
   else delete document.documentElement.dataset.theme
+  // the glass orb in the browser tab takes the theme's color too
+  const icon = document.querySelector('link[rel="icon"]')
+  if (icon) icon.href = theme ? `/icons/${theme}.png` : '/favicon.png'
 }
 
 function readSaved() {
